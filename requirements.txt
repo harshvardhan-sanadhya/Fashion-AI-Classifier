@@ -1,0 +1,10 @@
+
+tensorflow
+numpy
+Pillow
+Flask
+matplotlib
+pandas
+scikit-learn
+jupyter
+ipykernel
